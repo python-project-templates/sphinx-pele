@@ -14,7 +14,7 @@
     "test": "playwright test"
   },
   "dependencies": {
-    "pele": "1.10.0"
+    "pele": "1.13.0"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.1",
