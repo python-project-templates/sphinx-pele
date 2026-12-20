@@ -14,8 +14,12 @@ requirements-py:  ## install prerequisite python build requirements
 	uv pip install -r pyproject.toml --extra develop
 
 requirements-js:  ## install prerequisite javascript build requirements
+<<<<<<< before updating
 	pnpm --dir js install --frozen-lockfile
 	pnpm --dir js exec playwright install chromium
+=======
+	cd js && pnpm install && pnpm exec playwright install
+>>>>>>> after updating
 
 requirements: requirements-js requirements-py  ## setup project for development
 
